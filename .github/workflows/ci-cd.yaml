@@ -25,7 +25,7 @@ jobs:
         run: |
           SHORT_SHA="${GITHUB_SHA::7}"
           IMAGE="ghcr.io/sandarusndr/k3d-demo-app:${SHORT_SHA}"
-          docker build -t "$IMAGE" .
+          docker build --provenance=false -t "$IMAGE" .
           docker push "$IMAGE"
 
       - name: Update image tag in k8s/deployment.yaml
