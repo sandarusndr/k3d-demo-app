@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: ghcr.io/sandarusndr/k3d-demo-app:351c5ff
+          image: ghcr.io/sandarusndr/k3d-demo-app:cbb990f
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 80
